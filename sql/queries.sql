@@ -1,0 +1,13 @@
+CREATE DATABASE vaccination_analysis;
+USE vaccination_analysis;
+SHOW DATABASES;
+SHOW TABLES;
+SELECT COUNT(*) FROM coverage_clean;
+SHOW TABLES;
+SELECT COUNT(*) FROM incidence_clean;
+SHOW TABLES;
+SELECT COUNT(*) FROM reported_clean;
+SHOW TABLES;
+SELECT COUNT(*) FROM intro_clean;
+SHOW TABLES;
+SELECT COUNT(*) FROM schedule_clean;
